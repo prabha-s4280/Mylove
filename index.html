@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#26121f">
+<title>For My Bangaraluuu ❤️</title>
+<style>
+:root{--wine:#321827;--rose:#f4a6b7;--cream:#fff0dc;--gold:#f6c978;--ink:#452a36}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#63364b 0,#24131f 48%,#130d17 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#ff9eb5,#ffdf9c);z-index:20;box-shadow:0 0 12px #ff9eb5}
+.wrap{width:min(760px,92vw);margin:auto;padding:28px 0 70px}
+.cover{min-height:88vh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;border:1px solid #f5c4b544;border-radius:28px;padding:34px 22px;background:linear-gradient(160deg,#301b32dd,#6b3548bb 52%,#e18a6a55),radial-gradient(circle at 50% 85%,#f6a35d,transparent 45%);box-shadow:0 25px 80px #09060b99}
+.cover:before,.cover:after{content:"♡";position:absolute;color:#ffb7c8aa;font-size:100px;animation:float 5s ease-in-out infinite}
+.cover:before{top:7%;left:8%;transform:rotate(-15deg)}.cover:after{right:8%;bottom:9%;animation-delay:1.5s}
+.kicker{letter-spacing:5px;text-transform:uppercase;font:11px Arial,sans-serif;color:#ffdcae}
+h1{font-size:clamp(42px,10vw,76px);line-height:1.02;margin:20px 0 10px;color:#fff0dc;text-shadow:0 0 25px #ffb77c88;font-weight:normal;font-style:italic}
+.cover .name{font-size:clamp(26px,6vw,42px);color:#ffd27d;font-style:italic}
+.cover .subtitle{max-width:400px;margin:26px auto 0;line-height:1.8;color:#ffe8e3}
+.scrollhint{position:absolute;bottom:22px;left:0;right:0;font:11px Arial,sans-serif;letter-spacing:2px;color:#ffe4d6}
+.scrollhint span{display:block;font-size:24px;margin-top:6px;animation:bob 1.5s infinite}
+.book-page{position:relative;margin:28px auto;padding:clamp(26px,6vw,48px);min-height:360px;border-radius:8px 22px 22px 8px;color:var(--ink);background:linear-gradient(105deg,#ead4bd 0,#fff0dc 5%,#fff4e7 100%);box-shadow:12px 15px 35px #09060b77,inset 8px 0 14px #8a5c4930;transform:translateY(35px);opacity:0;transition:opacity .8s ease,transform .8s ease}
+.book-page.visible{opacity:1;transform:translateY(0)}
+.book-page:before{content:"";position:absolute;left:17px;top:0;bottom:0;width:1px;background:#b77e7b55}
+.page-no{font:10px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#a16d75}
+h2{font-size:clamp(27px,6vw,40px);font-weight:normal;font-style:italic;color:#8e455d;margin:14px 0 20px}
+p{font-size:clamp(16px,3.9vw,19px);line-height:1.85;margin:0 0 14px}
+.highlight{color:#b44f6b;font-weight:bold}
+.sticker{display:inline-block;margin-top:12px;padding:10px 16px;border:1px dashed #c17b86;border-radius:30px;color:#9e4d62;font-style:italic;transform:rotate(-2deg)}
+.dark-page{background:linear-gradient(145deg,#3b2036,#6c3a50);color:#ffede2;border:1px solid #f4b8c455;box-shadow:0 20px 45px #08050a99}
+.dark-page h2{color:#ffd18a}.dark-page .page-no{color:#f5b7c4}.dark-page .highlight{color:#ffd18a}
+.quote{font-size:clamp(21px,5vw,29px);line-height:1.55;text-align:center;font-style:italic;color:#ffe0ad;margin:25px 0}
+.heartline{text-align:center;font-size:25px;letter-spacing:9px;color:#c95e7d;margin:18px}
+.end{min-height:75vh;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:35px 20px}
+.end h2{font-size:clamp(34px,8vw,58px);color:#ffd28a}
+.end .big{font-size:clamp(23px,5vw,34px);color:#ffd6df;font-style:italic}
+ .footer{font:11px Arial,sans-serif;letter-spacing:2px;color:#d9aeba;margin-top:35px}
+.photo-frame{margin:24px auto 8px;padding:10px 10px 18px;background:#fffaf2;max-width:520px;box-shadow:0 10px 24px #2b172455;transform:rotate(-1deg);border-radius:3px}
+.photo-frame img{display:block;width:100%;max-height:620px;object-fit:cover;border-radius:2px}
+.photo-frame figcaption,.cover-photo figcaption{font-style:italic;text-align:center;color:#9c596c;font-size:14px;padding:12px 4px 0}
+.cover-photo{width:min(340px,82vw);margin:18px auto 0;padding:8px 8px 12px;background:#fff7ed;box-shadow:0 12px 28px #12091266;transform:rotate(1.5deg);border-radius:4px}
+.cover-photo img{display:block;width:100%;height:220px;object-fit:cover;object-position:center 40%;border-radius:2px}
+.dark-page .photo-frame{background:#fff1e5}
+.dark-page .photo-frame figcaption{color:#8e455d}
+@media(max-width:420px){.cover-photo img{height:190px}}
+@keyframes float{50%{translate:0 -15px;rotate:8deg}}@keyframes bob{50%{transform:translateY(7px)}}
+@media(min-width:700px){.book-page{min-height:330px}.cover{min-height:760px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<main class="wrap">
+<section class="cover">
+  <div>
+    <div class="kicker">A little book made with all my heart</div>
+    <h1>Happy Birthday</h1>
+    <div class="name">My Bangaraluuu! ❤️</div>
+    <div class="heartline">♡ ♥ ♡</div>
+    <figure class="cover-photo"><img src="photos/our-special-moment.png" alt="A special moment together"><figcaption>My favourite person, my favourite feeling. ❤️</figcaption></figure>
+    <p class="subtitle">Three years, countless conversations, a thousand feelings… and one person who became my favourite part of life.</p>
+  </div>
+  <div class="scrollhint">SCROLL TO OPEN OUR STORY <span>⌄</span></div>
+</section>
+
+<section class="book-page">
+  <div class="page-no">Page 01 · The beginning</div>
+  <h2>It started with a hello…</h2>
+  <p>Three years back online lo parichayam ayina nuvvu, eeroju naa life lo intha important person avuthavani yepuduu assalu anukoledu.</p>
+  <p>First friends ga start ayina mana journey, eeroju naa life lo ninnu oka <span class="highlight">special part</span> ga maarchindhi. Appudu oka simple friendship… ippudu naa heart ki chaala daggaraina oka beautiful bond. ❤️</p>
+  <div class="sticker">Some hellos become forever. ♡</div>
+</section>
+
+<section class="book-page dark-page">
+  <div class="page-no">Page 02 · You became my person</div>
+  <h2>You believed in me…</h2>
+  <p>Naa career, naa dreams, naa success kosam nuvvu chupinchina care, support, encouragement nannu chaala affect chesaayi.</p>
+  <p>Naa meedha nuvvu pettukunna nammakam, nannu nuvvu ardham cheskunna vidhanam choosi, ninnu naa life lo friend ga maatrame kaakunda <span class="highlight">life partner</span> ga choodaalanipinchindhi.</p>
+  <p>And I'm so happy that you accepted my love. ❤️</p>
+  <div class="quote">“You became my strength without even knowing it.”</div>
+</section>
+
+<section class="book-page">
+  <div class="page-no">Page 03 · Miles apart, close at heart</div>
+  <h2>Our little long-distance world</h2>
+  <p>Manam kalisindhi okkasare ayina, mana madhya unna bond maatram enno saarlu kalisinantha strong ga anipisthundhi.</p>
+  <p>Long distance lo unna kuda, nee voice vinagane, neetho video call maatladagane nuvvu naa pakkane unnattu anipisthundhi.</p>
+  <p>Nijam cheppalante, ninnu miss avuthunna feeling kanna, <span class="highlight">nuvvu naathone unnav ane feeling</span> ekkuva untundhi. 🥰</p>
+  <figure class="photo-frame"><img src="photos/our-selfie.jpg" alt="A happy selfie together"><figcaption>One little photo, a thousand happy memories. ❤️</figcaption></figure>
+  <div class="quote">“Different places. One heart.”</div>
+</section>
+
+<section class="book-page dark-page">
+  <div class="page-no">Page 04 · Us, with all our differences</div>
+  <h2>Different in many ways. One in love.</h2>
+  <p>Mana madhya casts different, regions different, lifestyles different, last ki job timings different! 😂 Enno differences unnaayi.</p>
+  <p>Kaani inni differences madhya kuda manalni kalipi unchindhi mana <span class="highlight">love</span>.</p>
+  <p>Mana madhya enno godavalu ayyaayi. Konni saarlu ika mana relationship ikkade aagipothundemo ani kuda anipinchindhi. Kaani prathisaari manam okariki okaram inka daggarayyaam, mana bond ni inka strong chesukunnam.</p>
+  <div class="sticker">Still choosing us. Every time. ❤️</div>
+</section>
+
+<section class="book-page">
+  <div class="page-no">Page 05 · The little things I dream of</div>
+  <h2>More than calls and messages…</h2>
+  <p>Enni calls maatladina, enni video calls chesina, enni messages pettukunna, konnisaarlu nee pakkana kurchoni nee cheyyi pattukoni maatladalani anipisthundhi.</p>
+  <p>Nee happiness ni naa kallatho choodali, nee sadness lo ninnu hug chesukovali, nee pakkana undi neeku support ga nilabadali anipisthundhi.</p>
+  <p>Oka roju ee distance antha dooram aipoyi, manam daily calls lo kaakunda <span class="highlight">daily pakkapakkana</span> undi maatladukune roju vasthundhani nammakam undhi.</p>
+  <div class="quote">Until then, you have my whole heart. 🫂</div>
+</section>
+
+<section class="book-page dark-page">
+  <div class="page-no">Page 06 · My favourite person</div>
+  <h2>You are so much more…</h2>
+  <p>Nuvvu naa love okkate maatrame kaadhu…</p>
+  <p class="quote">Naa strength. Naa happiness.<br>Naa biggest supporter.<br>Cute teddy bear. Naa bangaram.<br>Naa future dreams lo oka important part. ❤️</p>
+  <p>Appativaraku entha distance unna, naa heart lo nee place maatram eppatiki maaradhu.</p>
+</section>
+
+<section class="book-page">
+  <div class="page-no">Page 07 · My birthday wish for you</div>
+  <h2>All I wish for you…</h2>
+  <p>Ee birthday ki nenu korukunedhi okkate… Nuvvu eppudu happy ga undali, nee dreams anni nijam avvali, nee face meedha smile eppudu undali.</p>
+  <p>Nee success ni nee pakkana undi celebrate chese chance naaku yepuduu undali.</p>
+  <p>Thank you for coming into my life, for believing in me, for loving me and for being you. ❤️</p>
+  <div class="sticker">May life be as beautiful as your smile. 🎂</div>
+</section>
+
+<section class="book-page dark-page">
+  <div class="page-no">Page 08 · One promise from my heart</div>
+  <h2>In every version of my future…</h2>
+  <p>I don't know what the future has planned for us, but I know one thing…</p>
+  <div class="quote">Naa future lo nuvvu undalani nenu manaspoorthiga korukuntunna. ❤️</div>
+  <p>Distance may keep us apart physically, but nothing can change how close you are to my heart.</p>
+</section>
+
+<section class="end">
+  <div class="heartline">♡ ♥ ♡</div>
+  <div class="kicker">The last page, but never the last of us</div>
+  <h2>Happy Birthday,<br>My Bangaram!</h2>
+  <p class="big">I LOVE YOU SO MUCH! ❤️🫂😘</p>
+  <p>Here's to more memories, more laughter, more hugs, and the day we never have to say goodnight through a screen.</p>
+  <div class="heartline">♡ ♥ ♡</div>
+  <div class="footer">MADE WITH LOVE · JUST FOR YOU</div>
+</section>
+</main>
+<script>
+const pages=[...document.querySelectorAll('.book-page')];
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.14});
+pages.forEach(page=>observer.observe(page));
+const progress=document.getElementById('progress');
+function updateProgress(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%'}
+addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+</script>
+</body>
+</html>
